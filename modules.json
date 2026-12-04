@@ -3577,7 +3577,8 @@
         "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
         "vurguBg": "var(--mx-site-primary, #2563eb)",
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
-        "logoH": "44px"
+        "logoH": "44px",
+        "logoimg": ""
       },
       "data": [],
       "id": "94srco",
@@ -4019,7 +4020,7 @@
       ],
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #f3f4f2)",
         "stil": "ayrik-cizgili",
         "desen": "yok",
         "textcolor": "var(--mx-site-text, #1d2420)",
@@ -4759,7 +4760,35 @@
           "tr": "{i} / {n}",
           "en": "{i} / {n}",
           "ar": "{i} من {n}"
-        }
+        },
+        "gap": "10px",
+        "captions": "hover",
+        "cats": [
+          {
+            "id": "sac",
+            "name": {
+              "tr": "Saç",
+              "en": "Hair",
+              "ar": "الشعر"
+            }
+          },
+          {
+            "id": "bakim",
+            "name": {
+              "tr": "Bakım",
+              "en": "Care",
+              "ar": "العناية"
+            }
+          },
+          {
+            "id": "salon",
+            "name": {
+              "tr": "Salon",
+              "en": "Salon",
+              "ar": "الصالون"
+            }
+          }
+        ]
       },
       "data": [
         {
@@ -4918,7 +4947,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Hizmeti, uzmanı ve saati seçin. Randevudan önce ön bilgilendirme sayfasını okumanızı öneririz.",
+          "en": "Choose the service, specialist and time. We recommend reading the pre-visit information first.",
+          "ar": "اختاري الخدمة والمختصة والوقت. نوصي بقراءة معلومات قبل الزيارة أولًا."
+        },
         "btn1Url": "online-randevu",
         "btn2Url": "on-bilgilendirme",
         "number": "903420000000",
@@ -7324,7 +7357,7 @@
       "local": "body",
       "desing": {
         "img": "guzellik-hero-salon.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "ikon-liste",
         "name": {
           "tr": "Ön bilgilendirme",
@@ -7413,7 +7446,7 @@
       "name": "Değer Kayan Başlık — akan başlık bandı + açıklama ızgarası",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -7558,7 +7591,7 @@
       "local": "body",
       "desing": {
         "img": "guzellik-hero-salon.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Nar Atölye",
